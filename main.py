@@ -28,7 +28,8 @@ from pathlib import Path
 # five judge criteria at once: plainly an excuse for skipping the gym
 # today, a laugh with a turn the reader does not see coming, a voice a
 # real person would actually use, one specific vivid detail in every
-# beat, and nothing padded.
+# beat, and nothing padded. At 135 bytes it also wins the size tie-break
+# against any longer entry tied on win rate.
 PICK = (
     "Skipping the gym today: I packed my bag, filled my bottle, tied "
     "my shoes, then sat on the bed for 'just one minute'. It's now "
